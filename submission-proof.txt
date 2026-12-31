@@ -1,0 +1,42 @@
+=== CLUSTER & SERVICES ===
+NAME                        READY   UP-TO-DATE   AVAILABLE   AGE   CONTAINERS   IMAGES                      SELECTOR
+deployment.apps/service-a   1/1     1            1           8d    service-a    localhost/service-a:local   app=service-a
+deployment.apps/service-b   1/1     1            1           8d    service-b    localhost/service-b:local   app=service-b
+
+NAME                             READY   STATUS    RESTARTS      AGE   IP           NODE                     NOMINATED NODE   READINESS GATES
+pod/service-a-7879dcc7c5-pntkq   1/1     Running   5 (96s ago)   8d    10.244.0.2   scm-4010-control-plane   <none>           <none>
+pod/service-b-56c458d97b-lwdkj   1/1     Running   5 (96s ago)   8d    10.244.0.6   scm-4010-control-plane   <none>           <none>
+
+NAME                 TYPE        CLUSTER-IP     EXTERNAL-IP   PORT(S)    AGE   SELECTOR
+service/kubernetes   ClusterIP   10.96.0.1      <none>        443/TCP    8d    <none>
+service/service-a    ClusterIP   10.96.97.35    <none>        5000/TCP   8d    app=service-a
+service/service-b    ClusterIP   10.96.58.236   <none>        5005/TCP   8d    app=service-b
+
+NAME                   ENDPOINTS         AGE
+endpoints/kubernetes   10.89.0.2:6443    8d
+endpoints/service-a    10.244.0.2:5000   8d
+endpoints/service-b    10.244.0.6:5005   8d
+=== SERVICE-A LOGS ===
+warn: Microsoft.AspNetCore.DataProtection.Repositories.FileSystemXmlRepository[60]
+      Storing keys in a directory '/root/.aspnet/DataProtection-Keys' that may not be persisted outside of the container. Protected data will be unavailable when container is destroyed. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+warn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[35]
+      No XML encryptor configured. Key {177553e0-bf5c-4c6c-81ea-ba623d1b8de7} may be persisted to storage in unencrypted form.
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://0.0.0.0:5000
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /app
+=== SERVICE-B LOGS ===
+warn: Microsoft.AspNetCore.Server.Kestrel[0]
+      Overriding address(es) 'http://*:8080'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://[::]:5005
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /app

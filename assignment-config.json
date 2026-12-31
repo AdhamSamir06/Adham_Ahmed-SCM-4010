@@ -1,0 +1,24 @@
+{
+  "studentId": "2124009",
+  "assignmentNumber": 4010,
+  "project": "Training",
+  "services": {
+    "serviceA": "Enrolment",
+    "serviceB": "Seat capacity"
+  },
+  "kubernetesNamespace": "scm-4010",
+  "repositoryName": "SCM-4010",
+  "imageNames": {
+    "serviceA": "service-a-4010",
+    "serviceB": "service-b-4010"
+  },
+  "initialCapacities": {
+    "4010-R1": 4030,
+    "4010-R2": 4035,
+    "4010-R3": 4040
+  },
+  "businessRules": {
+    "maxSeatsPerEnrolment": 5,
+    "oneActiveEnrolmentPerTeamPerCourse": true
+  }
+}

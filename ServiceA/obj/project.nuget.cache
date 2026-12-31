@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "dgSpecHash": "BNcjbPTy4H0=",
+  "success": true,
+  "projectFilePath": "D:\\SCM-4010\\ServiceA\\ServiceA.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Ealhmd\\.nuget\\packages\\google.protobuf\\3.36.2\\google.protobuf.3.36.2.nupkg.sha512",
+    "C:\\Users\\Ealhmd\\.nuget\\packages\\grpc.core.api\\2.85.0\\grpc.core.api.2.85.0.nupkg.sha512",
+    "C:\\Users\\Ealhmd\\.nuget\\packages\\grpc.net.client\\2.85.0\\grpc.net.client.2.85.0.nupkg.sha512",
+    "C:\\Users\\Ealhmd\\.nuget\\packages\\grpc.net.clientfactory\\2.85.0\\grpc.net.clientfactory.2.85.0.nupkg.sha512",
+    "C:\\Users\\Ealhmd\\.nuget\\packages\\grpc.net.common\\2.85.0\\grpc.net.common.2.85.0.nupkg.sha512",
+    "C:\\Users\\Ealhmd\\.nuget\\packages\\grpc.tools\\2.86.0\\grpc.tools.2.86.0.nupkg.sha512",
+    "C:\\Users\\Ealhmd\\.nuget\\packages\\microsoft.aspnetcore.authentication.jwtbearer\\10.0.0\\microsoft.aspnetcore.authentication.jwtbearer.10.0.0.nupkg.sha512",
+    "C:\\Users\\Ealhmd\\.nuget\\packages\\microsoft.bcl.cryptography\\10.0.2\\microsoft.bcl.cryptography.10.0.2.nupkg.sha512",
+    "C:\\Users\\Ealhmd\\.nuget\\packages\\microsoft.identitymodel.abstractions\\8.23.0\\microsoft.identitymodel.abstractions.8.23.0.nupkg.sha512",
+    "C:\\Users\\Ealhmd\\.nuget\\packages\\microsoft.identitymodel.jsonwebtokens\\8.23.0\\microsoft.identitymodel.jsonwebtokens.8.23.0.nupkg.sha512",
+    "C:\\Users\\Ealhmd\\.nuget\\packages\\microsoft.identitymodel.logging\\8.23.0\\microsoft.identitymodel.logging.8.23.0.nupkg.sha512",
+    "C:\\Users\\Ealhmd\\.nuget\\packages\\microsoft.identitymodel.protocols\\8.0.1\\microsoft.identitymodel.protocols.8.0.1.nupkg.sha512",
+    "C:\\Users\\Ealhmd\\.nuget\\packages\\microsoft.identitymodel.protocols.openidconnect\\8.0.1\\microsoft.identitymodel.protocols.openidconnect.8.0.1.nupkg.sha512",
+    "C:\\Users\\Ealhmd\\.nuget\\packages\\microsoft.identitymodel.tokens\\8.23.0\\microsoft.identitymodel.tokens.8.23.0.nupkg.sha512",
+    "C:\\Users\\Ealhmd\\.nuget\\packages\\system.identitymodel.tokens.jwt\\8.23.0\\system.identitymodel.tokens.jwt.8.23.0.nupkg.sha512"
+  ],
+  "logs": []
+}
